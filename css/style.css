@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contener {
+    width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#btnAdd {
+    background: rgb(20, 215, 20);
+    color: white;
+}
+
+#btnSearch {
+    background:rgb(12, 51, 168);
+    color: white;
+}
+
+.livre {
+    background: white;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 8px;
+}
+
+.btnSupprimer {
+    background:red;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    margin-top: 8px;
+    cursor: pointer;
+}

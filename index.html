@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ma Bibliothèque</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Ma Bibliothèque 📚</h1>
+
+    
+    <div class="container">
+
+        <!-- Formulaire -->
+        <h2>Ajouter un livre 📕</h2>
+
+        <label for="titre">Titre :</label>
+        <input type="text" id="titre">
+
+        <label for="auteur">Auteur 👨👩 :</label>
+        <input type="text" id="auteur">
+
+        <label for="categorie">Catégorie :</label>
+        <select id="categorie"></select>
+
+        <button id="btnAdd">Ajouter ✅</button>
+
+        <hr>
+
+        <!-- Recherche -->
+        <h2>Rechercher un livre 📔</h2>
+        <input type="text" id="searchInput" placeholder="Titre ou Auteur...">
+        <button id="btnSearch">Rechercher 👀</button>
+
+        <hr>
+
+        <!-- Liste -->
+        <h2>Liste des livres 📖</h2>
+        <div id="listeLivres"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
